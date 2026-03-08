@@ -1,0 +1,7 @@
+__pycache__
+*.pyc
+*.pyo
+data/eswiktionary.xml
+data/latin_dict.json
+data/debug.log
+venv
